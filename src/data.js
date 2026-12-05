@@ -1,11 +1,26 @@
 import resort from "./assets/resort.webp";
 import duyanan from "./assets/duyanan.webp";
+import trifts from "./assets/urbantrifts-store.webp";
+import triftsChat from "./assets/urbantrifts-chat.webp";
+import triftsDesk from "./assets/urbantrifts-dashboard.webp";
 
 export const TO = "almagronormel.12@gmail.com";
 export const NODES = [["Web", 17, 26], ["Support", 80, 18], ["Digital", 88, 63], ["Systems", 55, 89], ["Creative", 13, 72]];
 export const FILTERS = ["Web", "Systems", "Support"];
 
 export const PROJECTS = [
+  { id: "trifts", tags: ["Web"], kind: "Web / Frontend", title: "Urban Trifts",
+    desc: "A storefront for a curated pre-loved sneaker shop, built around the line “Good shoes. Second stories.” It includes a hero showcase, collection navigation, product search, wishlist and cart icons, and a free-shipping banner.",
+    stack: ["Responsive design", "E-commerce UI", "Brand styling"], link: "https://urbantrifts-mel.vercel.app/",
+    img: trifts, alt: "Urban Trifts home page with the headline Good shoes. Second stories. and a pre-loved sneaker on a tilted card." },
+  { id: "trifts-assistant", tags: ["Web", "Systems", "Support"], kind: "AI application / Full-stack", title: "Urban Trifts Support Desk: AI Customer Assistant",
+    desc: "A support chat assistant for the Urban Trifts shop. Shoppers can ask about late orders, returns, or a wrong size, and are told that a teammate confirms order, return, and refund details. It runs on a locally hosted Ollama model.",
+    stack: ["Ollama", "Node.js", "Local LLM", "Chat UI"], link: "https://urban-trifts-support-desk-web.vercel.app/",
+    img: triftsChat, alt: "Urban Trifts support chat with the heading How can I help you today? and suggested prompts such as Track a late order and Start a return." },
+  { id: "trifts-dashboard", tags: ["Web", "Systems", "Support"], kind: "Support tool / Demo", title: "Urban Trifts Support Desk: Agent Dashboard",
+    desc: "A demo dashboard for support agents with a ticket inbox, status, priority, and category controls, and manual escalation. An AI reply assistant drafts responses from a knowledge base. It runs on fictional data saved in the browser.",
+    stack: ["AI-assisted replies", "Knowledge base", "Ticket workflow"], link: "https://urbantriftssd-7dby.vercel.app/",
+    img: triftsDesk, alt: "Urban Trifts Support Desk dashboard showing ticket counts, an inbox list, a ticket detail view, and an AI assistance panel." },
   { id: "resort", tags: ["Web"], kind: "Web / Frontend", title: "Adventure Resort Booking",
     desc: "A resort booking interface designed for a modern hospitality experience.",
     stack: ["React", "Vite", "Tailwind CSS"], link: "https://adventure-resort-kappa.vercel.app/",

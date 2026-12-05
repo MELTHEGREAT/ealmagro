@@ -135,3 +135,29 @@ dialog::backdrop{background:rgba(13,27,42,.6)}
 .tk .alt a.main{background:var(--sig);border-color:var(--sig);color:var(--on-sig)}
 .tk p{margin:8px 0 0;color:var(--mute)}
 [hidden]{display:none!important}
+
+/* Project preview: clickable screenshot, live button, centered panel */
+.card button.art{position:relative;width:100%;padding:0;margin:0;border:0;border-bottom:1px solid var(--line);cursor:zoom-in;font:inherit;color:inherit;text-align:left}
+.card .art .hint{position:absolute;right:12px;bottom:12px;padding:4px 12px;border:1px solid var(--line);border-radius:999px;background:var(--panel);color:var(--ink);font-size:14px;font-weight:500;transition:border-color .2s,color .2s}
+.card button.art:hover .hint,.card button.art:focus-visible .hint{border-color:var(--sig);color:var(--sig)}
+.btn.live{display:inline-flex;align-items:center;gap:8px;text-decoration:none}
+.btn.ghost{background:transparent;color:var(--ink);border:1px solid var(--line)}
+.btn.ghost:hover{filter:none;border-color:var(--sig)}
+dialog.pd{max-width:880px}
+.pd-top{display:flex;align-items:flex-start;gap:12px;padding:18px 24px}
+.pd-top small{display:block;color:var(--mute);font-size:14px}
+.pd-top b{display:block;font:700 24px/1.15 "Bricolage Grotesque",sans-serif;letter-spacing:-.02em}
+.pd-top .x{margin-left:auto;background:none;border:0;color:var(--mute);font-size:28px;line-height:1;cursor:pointer;padding:4px 8px}
+.pd-img{display:block;width:100%;height:auto;border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:var(--bg)}
+.pd-body{padding:20px 24px 24px;display:flex;flex-direction:column;gap:14px}
+.pd-body p{margin:0;color:var(--mute)}
+.pd-body .chips{margin:0}
+.pd-actions{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin-top:6px}
+.pd-actions .btn.live{padding:12px 24px}
+.pd-host{margin-left:auto;color:var(--mute);font-size:14px}
+@keyframes pd-in{from{opacity:0;transform:translateY(12px) scale(.97)}to{opacity:1;transform:none}}
+@keyframes pd-fade{from{opacity:0}to{opacity:1}}
+dialog.pd[open]{animation:pd-in .22s ease-out}
+dialog.pd[open]::backdrop{animation:pd-fade .22s ease-out}
+@media(max-width:560px){.pd-host{margin-left:0;flex-basis:100%}.pd-top{padding:16px}.pd-body{padding:16px 16px 20px}}
+@media(prefers-reduced-motion:reduce){dialog.pd[open],dialog.pd[open]::backdrop{animation:none}}
